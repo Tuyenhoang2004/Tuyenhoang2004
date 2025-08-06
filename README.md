@@ -31,7 +31,6 @@
 |--------|-------------|------|
 | 🧥 [JacketProject](https://github.com/Tuyenhoang2004/JacketProject) | Laravel-based e-commerce site for jacket sales | Team Leader / Full-stack Developer |
 | 🏢 Apartment Testing System | Manual test case execution for an apartment management app | Tester |
-| 🛒 Business Analyst Simulation | Use Case & ERD design for e-commerce analysis | Business Analyst |
 
 ---
 
